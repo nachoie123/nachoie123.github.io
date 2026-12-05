@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+ <channel>
+  <title>Bote</title>
+  <item>
+   <title>Bote 1.2</title>
+   <pubDate>Sat, 05 Dec 2026 11:19:57 GMT</pubDate>
+   <sparkle:version>7</sparkle:version>
+   <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+   <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+   <description><![CDATA[<ul><li>En la demo, los jugadores de ejemplo tienen nombres nuevos.</li><li>Las partidas de ejemplo de la demo usan esos mismos nombres, así que se ven coherentes.</li><li>Es un cambio pequeño: no hay novedades nuevas en las funciones de la app.</li><li>El enlace a la película en el README y la subida a TestFlight son internos, así que no los he incluido.</li><li>Esta semana casi nada se nota para quien usa la app. Si quieres que el texto suene a novedad, dime qué cambió de verdad para el usuario y lo ajusto.</li></ul>]]></description>
+   <enclosure url="https://github.com/nachoie123/bote/releases/download/v1.2-mac/Bote-1.2.zip" sparkle:edSignature="NOV0iaR+g9kmfzdQbTMiR6uHUEL4DJaQrdIRt0/gKBwZgEKsQCXJRqlalc6RYTmGyoSz4xHAOYdaS2vc1FDSBg==" length="1297760" type="application/octet-stream"/>
+  </item>
+ </channel>
+</rss>
