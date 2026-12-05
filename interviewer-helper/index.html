@@ -108,17 +108,20 @@
   .limit{margin-top:28px;padding-top:18px;border-top:1px solid var(--edge-soft);color:var(--faint);font-size:14px}
 
   /* features: each card carries a real piece of the app */
-  .cards{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:48px}
-  .card{grid-column:span 3;border:1px solid var(--edge);border-radius:var(--r);background:var(--raise);overflow:hidden;display:flex;flex-direction:column}
-  .card.small{grid-column:span 2}
+  .cards{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-top:48px}
+  .card{grid-column:span 6;border:1px solid var(--edge);border-radius:var(--r);background:var(--raise);overflow:hidden;display:flex;flex-direction:column}
+  .card.small{grid-column:span 3}
   .card .txt{padding:28px 28px 26px}
   .card h3{font-size:24px;letter-spacing:-.025em}
   .card p{color:var(--dim);font-size:16px;margin-top:10px}
   .shot{position:relative;height:230px;overflow:hidden;border-bottom:1px solid var(--edge-soft);background:#101014}
   .shot img{position:absolute;left:0;top:0;width:100%;height:auto}
   .shot::after{content:"";position:absolute;inset:auto 0 0;height:70px;background:linear-gradient(rgb(20 20 25 / 0),var(--raise))}
-  .shot.ask,.shot:has(.states),.shot:has(.keys){display:grid;place-items:center}
-  .shot.ask::after,.shot:has(.states)::after,.shot:has(.keys)::after{display:none}
+  .shot.ask,.shot:has(.states),.shot:has(.keys),.shot:has(.files){display:grid;place-items:center}
+  .shot.ask::after,.shot:has(.states)::after,.shot:has(.keys)::after,.shot:has(.files)::after{display:none}
+  .files{list-style:none;margin:0;padding:0;display:grid;gap:10px;width:min(84%,250px)}
+  .files li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 12px;border:1px solid var(--edge-soft);border-radius:10px;background:#17171c;font-size:14px;color:var(--ink);white-space:nowrap}
+  .files small{font-size:12px;color:var(--faint)}
   .card .asks{font-size:13px;margin:0;color:var(--faint)}
   .card .said{font-size:clamp(22px,2.2vw,28px);font-weight:500;letter-spacing:-.02em;color:var(--ink);margin-top:10px;text-align:center;padding:0 24px;line-height:1.2}
   .shot.ask>div{text-align:center}
@@ -152,6 +155,7 @@
     .js .rv.in{opacity:1;transform:none}
   }
 
+  @media (max-width:1120px){.card.small{grid-column:span 6}} /* four small cards per row only where ⌘⇧S fits */
   @media (max-width:900px){
     :root{--gut:16px}
     .top nav a:not(.go){display:none}
@@ -176,7 +180,7 @@
     <nav aria-label="Page">
       <a href="#film">Film</a>
       <a href="#how">How it works</a>
-      <a class="go" href="https://github.com/nachoie123/interviewer-helper/releases/download/v1.1.1/Interviewer-Helper-1.1.1.pkg">Download</a>
+      <a class="go" href="https://github.com/nachoie123/interviewer-helper/releases/download/v1.2.0/Interviewer-Helper-1.2.0.pkg">Download</a>
     </nav>
   </div>
 </header>
@@ -185,9 +189,9 @@
   <div class="wrap hero">
     <p class="soon rv"><i aria-hidden="true"></i>Free for Mac · Apple silicon</p>
     <h1 class="rv"><span>Hears the question.</span><span class="dim">Drafts the answer in about a second.</span></h1>
-    <p class="lead rv">A small panel for your Mac that listens to a practice interview or a call, writes the question down as it’s said, and suggests what to say, built from your own profile. In English or Spanish, on your own free Groq API key.</p>
+    <p class="lead rv">A small panel for your Mac that listens to a practice interview or a call, writes the question down as it’s said, and suggests what to say, built from your own profile and the documents you add. In English or Spanish, on your own free Groq API key.</p>
     <div class="cta rv">
-      <a class="btn" href="https://github.com/nachoie123/interviewer-helper/releases/download/v1.1.1/Interviewer-Helper-1.1.1.pkg">Download for Mac <span aria-hidden="true">↓</span></a>
+      <a class="btn" href="https://github.com/nachoie123/interviewer-helper/releases/download/v1.2.0/Interviewer-Helper-1.2.0.pkg">Download for Mac <span aria-hidden="true">↓</span></a>
       <a class="cue" href="#film">Watch the 40 s film <span aria-hidden="true">↓</span></a>
     </div>
     <div class="frame rv">
@@ -248,6 +252,10 @@
           <div class="txt"><h3>English or Spanish</h3><p>It answers in the language of the question, so you can switch mid-call. Opinion and general questions get a general answer, without dragging your CV in.</p></div>
         </article>
         <article class="card small rv">
+          <div class="shot"><ul class="files" aria-label="Three documents added for a call"><li>job-post.pdf<small>412 words</small></li><li>case.pptx<small>1,180 words</small></li><li>agenda.docx<small>96 words</small></li></ul></div>
+          <div class="txt"><h3>Documents for the call</h3><p>Drop the job post, company notes, a case or the slides on the panel: PDF, Word, PowerPoint or text. Answers use their names and numbers.</p></div>
+        </article>
+        <article class="card small rv">
           <div class="shot ask"><div><p class="asks">The Mac asks out loud</p><p class="said">“Walk me through a DCF.”</p></div></div>
           <div class="txt"><h3>Practice mode</h3><p>The Mac reads one of 19 interview questions out loud, in English or Spanish. The app answers, and every round is timed and logged.</p></div>
         </article>
@@ -278,9 +286,9 @@
   <div class="wrap end">
     <img class="bar-strip rv" src="bar.jpg" alt="The app’s top bar: listen, transcript and status" width="1120" height="82" loading="lazy">
     <h2 class="rv">Free for Mac.</h2>
-    <p class="rv">Signed and notarized by Apple. One installer: double-click, it lands in Applications and opens. It updates itself: new versions install when you quit the app. Apple silicon, 110 MB; the live words are built for macOS 26. It needs a free Groq key: on first launch one button opens Groq, you copy the key and it fills in by itself. Your key and profile are saved only on your Mac; to answer, the audio of each sentence, your profile and any screenshot you take go to Groq.</p>
+    <p class="rv">Signed and notarized by Apple. One installer: double-click, it lands in Applications and opens. It updates itself: new versions install when you quit the app. Apple silicon, 110 MB; the live words are built for macOS 26. It needs a free Groq key: on first launch one button opens Groq, you copy the key and it fills in by itself. Your key, profile and documents are saved only on your Mac; to answer, the audio of each sentence, your profile, your documents and any screenshot you take go to Groq.</p>
     <div class="cta rv">
-      <a class="btn" href="https://github.com/nachoie123/interviewer-helper/releases/download/v1.1.1/Interviewer-Helper-1.1.1.pkg">Download for Mac <span aria-hidden="true">↓</span></a>
+      <a class="btn" href="https://github.com/nachoie123/interviewer-helper/releases/download/v1.2.0/Interviewer-Helper-1.2.0.pkg">Download for Mac <span aria-hidden="true">↓</span></a>
       <a class="cue" href="https://github.com/nachoie123/interviewer-helper">Source on GitHub</a>
       <a class="cue" href="https://nachosanbenito.com/#work">More projects</a>
     </div>
