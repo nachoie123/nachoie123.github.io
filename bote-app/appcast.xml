@@ -3,13 +3,13 @@
  <channel>
   <title>Bote</title>
   <item>
-   <title>Bote 1.4</title>
-   <pubDate>Mon, 21 Dec 2026 10:04:38 GMT</pubDate>
-   <sparkle:version>11</sparkle:version>
-   <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+   <title>Bote 1.5</title>
+   <pubDate>Sun, 27 Dec 2026 00:29:06 GMT</pubDate>
+   <sparkle:version>13</sparkle:version>
+   <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-   <description><![CDATA[<ul><li>Nueva build de prueba de Bote en TestFlight.</li><li>Sin cambios visibles en la app respecto a la versión anterior.</li></ul>]]></description>
-   <enclosure url="https://github.com/nachoie123/bote/releases/download/v1.4-mac/Bote-1.4.zip" sparkle:edSignature="+kD9cQt+xAk+V/MhsJ9N/zJiWULJSyyQealBjG6bW0UiAwbgzltmE2dgOisaXmDDEW0/Y0Kw3PI1+MPOLiEVCg==" length="1297742" type="application/octet-stream"/>
+   <description><![CDATA[<ul><li>Ya está disponible en TestFlight.</li></ul>]]></description>
+   <enclosure url="https://github.com/nachoie123/bote/releases/download/v1.5-mac/Bote-1.5.zip" sparkle:edSignature="y9gJ+Mm8ypbMxrHtTHeNcnZiprhWVVhdEliC3TLaahItsB5eQy3MOKqBiOjwW3ZcSsxk24A+ai9zI5QYdQTSBQ==" length="1297714" type="application/octet-stream"/>
   </item>
  </channel>
 </rss>
